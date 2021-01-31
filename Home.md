@@ -5,15 +5,16 @@ ___
 
 ## Prérequis
 
-* Avoir assisté au module [Agile](https://github.com/m2i-cyril/Agile)
+* Avoir assisté au module [Agile](https://github.com/seeren-training/Agile)
 
 ___
 
 ## Sommaire
 
-* [Planifier la release](https://github.com/seeren-training/Scrum/wiki/01)
-* [Planifier le sprint](https://github.com/seeren-training/Scrum/wiki/02)
-* [Que le Sprint commence](https://github.com/seeren-training/Scrum/wiki/03)
+* [Vue globale](https://github.com/seeren-training/Scrum/wiki/01)
+* [Planifier la release](https://github.com/seeren-training/Scrum/wiki/02)
+* [Planifier le sprint](https://github.com/seeren-training/Scrum/wiki/03)
+* [Que le Sprint commence](https://github.com/seeren-training/Scrum/wiki/04)
 
 ___
 
